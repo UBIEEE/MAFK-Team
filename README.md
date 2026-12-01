@@ -39,8 +39,10 @@ For each component include a link to its product page, quantity, price, and a de
 - Coding (Simulated and worked)
 
 ### Fei Ji     
-- CAD Design (Not Started)
-- Schematic for wiring (Basic DONE 11/18/2026 Waiting to be Approved)
+- CAD Design (Started 12/1/2026 and need to confirm with Peter to make sure it works)
+- Schematic for wiring
+  - (Basic DONE 11/18/2026 Waiting to be Approved)
+  - (Updated on 11/25/2026)
 - Bill of Material (Basic DONE 11/18/2026 Waiting to be Approved)
 - Parts is a rought version of BOM (Done 11/10/2026)
 - 
