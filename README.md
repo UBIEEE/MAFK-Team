@@ -3,7 +3,8 @@
 On GitHub, create a new repository based on this template. Your repository should hold all design files, code, and documentation for your MicroMouse robot.
 
 ## Overview
-<img width="982" height="573" alt="Screenshot 2026-11-27 013454" src="https://github.com/user-attachments/assets/5781a3ae-2bf3-4d92-8545-a8b3700fb81f" />
+<img width="937" height="613" alt="Screenshot 2026-12-02 152821" src="https://github.com/user-attachments/assets/ded06972-0387-4fb2-b08e-0b44f3761f82" />
+
 
 The goal of our project is to design a working micromouse by the end of the fall 2026 semester or if not the spring of 2027.
 
@@ -39,7 +40,9 @@ For each component include a link to its product page, quantity, price, and a de
 - Coding (Simulated and worked)
 
 ### Fei Ji     
-- CAD Design (Started 12/1/2026 and need to confirm with Peter to make sure it works)
+- CAD Design
+  - (Started 12/1/2026 and need to confirm with Peter to make sure it works)
+  - (12/2/2026 Added IR cover and pins for CAD)
 - Schematic for wiring
   - (Basic DONE 11/18/2026 Waiting to be Approved)
   - (Updated on 11/25/2026)
