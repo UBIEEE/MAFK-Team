@@ -3,8 +3,7 @@
 On GitHub, create a new repository based on this template. Your repository should hold all design files, code, and documentation for your MicroMouse robot.
 
 ## Overview
-<img width="937" height="613" alt="Screenshot 2026-12-02 152821" src="https://github.com/user-attachments/assets/ded06972-0387-4fb2-b08e-0b44f3761f82" />
-
+<img width="851" height="580" alt="Screenshot 2026-12-02 164338" src="https://github.com/user-attachments/assets/756f578e-0f08-429e-81aa-aa4e1e3b27ef" />
 
 The goal of our project is to design a working micromouse by the end of the fall 2026 semester or if not the spring of 2027.
 
