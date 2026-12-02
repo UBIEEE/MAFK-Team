@@ -46,6 +46,7 @@ For each component include a link to its product page, quantity, price, and a de
 - Schematic for wiring
   - (Basic DONE 11/18/2026 Waiting to be Approved)
   - (Updated on 11/25/2026)
+  - (Updated on 12/02/2026)
 - Bill of Material (Basic DONE 11/18/2026 Waiting to be Approved)
 - Parts is a rought version of BOM (Done 11/10/2026)
 - 
